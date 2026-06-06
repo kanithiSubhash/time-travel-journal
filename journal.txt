@@ -1,3 +1,4 @@
 Entry 1: Project Established.Entry 2: Added database configuration logic 
 Entry 3: Added login feature 
 Entry 4: Fixed bugs 
+Entry 5: Final update 
