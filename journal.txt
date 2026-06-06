@@ -1,1 +1,1 @@
-Entry 1: Project Established.
+Entry 1: Project Established.Entry 2: Added database configuration logic 
